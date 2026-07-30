@@ -87,4 +87,4 @@ if foundb and foundm:
 elif foundb:
   print(f'Beach {best_dist}')
 elif foundm:
-  print(f'Mountains {best_dist}')
+  print(f'Mountains {best_dist}') 
