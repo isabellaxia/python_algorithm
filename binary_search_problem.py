@@ -21,3 +21,15 @@ Constraints:
 - 0 <= m_i <= 10^6[cite: 16]
 - m_i has a maximum of 10^6 queries/elements[cite: 16]
 """
+
+from bisect import bisect_left
+n = int(input())
+sequence = list(map(int, input().split()))
+numbers = map(int, input().split())
+def binarySearch(array, target):    
+    idx = bisect_left(array, target)
+    if idx < len(array) and array[idx] == target:
+        return idx + 1  
+    return 0           
+results = [binarySearch(sequence, number) for number in numbers]
+print(*results)
